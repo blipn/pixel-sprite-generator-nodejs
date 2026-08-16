@@ -1,4 +1,5 @@
 
+
 ![GitHub package.json version](https://img.shields.io/github/package-json/v/blipn/pixel-sprite-generator-nodejs)
 ![David](https://img.shields.io/david/blipn/pixel-sprite-generator-nodejs)
 [![License](https://img.shields.io/github/license/blipn/pixel-sprite-generator-nodejs)](https://raw.githubusercontent.com/blipn/pixel-sprite-generator-nodejs/master/LICENSE)
@@ -28,7 +29,7 @@ const pixelMaker = require('pixel-sprite-generator-nodejs')
 const outputDirectory = './sprite/'
 
 const sprite = pixelMaker.createCreature(outputDirectory, (name) => {
-        console.log(`Random creature ${outputDirectory}${name} created`)
+        console.log(`Random creature ${outputDirectory}${name}.png created`)
     });
 
 ```
@@ -36,7 +37,7 @@ Or
 
 ```javascript
 const dragon = pixelMaker.createCreature(outputDirectory, (name) => {
-        console.log(`Dragon sprite created in ${outputDirectory}${name}`)
+        console.log(`Dragon sprite created in ${outputDirectory}${name}.png`)
     }, pixelMaker.masks.dragon);
 
 ```
